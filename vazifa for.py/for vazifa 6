@@ -1,0 +1,6 @@
+price = float(input("1 kg konfet narxini kiriting: "))
+
+for i in range(12, 21, 2):
+    kg = i / 10
+    print(kg, "kg konfet narxi =", kg * price)
+

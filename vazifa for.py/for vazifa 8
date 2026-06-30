@@ -1,0 +1,9 @@
+a = int(input("a ni kiriting: "))
+b = int(input("b ni kiriting: "))
+
+kopaytma = 1
+for i in range(a, b + 1):
+    kopaytma *= i
+
+print("Ko‘paytma =", kopaytma)
+

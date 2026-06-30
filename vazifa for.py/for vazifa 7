@@ -1,0 +1,9 @@
+a = int(input("a ni kiriting (a < b): "))
+b = int(input("b ni kiriting: "))
+
+summa = 0
+for i in range(a, b + 1):
+    summa += i
+
+print("Yig'indi =", summa)
+
